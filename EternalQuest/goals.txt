@@ -1,0 +1,3 @@
+100
+SimpleGoal|Fence my land|Business|100|True
+ChecklistGoal|Get my Job as a Software Engineer|USA life|50|0|20|5
